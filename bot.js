@@ -5,7 +5,8 @@ const bot = mineflayer.createBot({
   host: process.env.MC_HOST,
   port: Number(process.env.MC_PORT),
   username: process.env.BOT_NAME || 'HelperBot',
-  auth: 'offline'
+  auth: 'offline',
+  version: '26.3'
 })
 
 const OWNER = (process.env.OWNER_NAME || '').toLowerCase()
