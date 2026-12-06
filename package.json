@@ -6,7 +6,8 @@
     "start": "node bot.js"
   },
   "dependencies": {
-    "mineflayer": "latest",
-    "mineflayer-pathfinder": "latest"
+    "@wp2508/mineflayer": "4.42.10",
+    "mineflayer-pathfinder": "latest",
+    "minecraft-data": "latest"
   }
 }
